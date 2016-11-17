@@ -9,6 +9,7 @@ When there is a new medium, the natural thing to do is to re-create all of the f
 
 #### Why this talk, why now?
 
-This talk showcases these design patterns in a collection of interactive virtual worlds rendered in the browser.  The pace of iteration is increasing with the advent of declarative scene-building libraries like A-Frame and WebVR browser APIs for input devices and head-mounted displays. Widely available head-mounted-display and associated position-tracking systems like the HTC Vive now enable us to experience virtual worlds in more natural, visceral way than ever before.
+This talk showcases design patterns for encoding data in a collection of interactive virtual worlds rendered in the browser.  
 
-
+The advent of declarative scene-building libraries like 
+A-Frame means we as developers of three-dimensional scenes can iterate even faster. Widely available head-mounted-display and associated position-tracking systems like the HTC Vive now enable us to experience these scenes, these virtual worlds in more natural, visceral ways than ever before. WebVR browser APIs for head-mounted displays and input devices mean that these natural, visceral experiences can be created and shared on the open web. 
