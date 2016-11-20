@@ -1,7 +1,7 @@
 #### Encoding Data in Virtual Worlds
 #### Exploring Data in Virtual Worlds (alt)
 
-When there is a new medium, the natural thing to do is to re-create all of the familiar forms in the new medium. Right now, we're building three-dimensional scatter plots, flat maps with bars on top, and tag clouds with a bit of depth. These early explorations of the design space are just the beginning.  What will we create when we've exhausted all the familiar forms? That is to say, what (novel?) design patterns for encoding data work particularly well in these new virtual worlds? What new doors can VR open for data exploration?
+When there is a new medium, the natural thing to do is to re-create all of the familiar forms in the new medium. Right now, we're building three-dimensional scatter plots, flat maps with bars on top, and tag clouds with a bit of depth. These are early explorations of a vast design space. What will we create when we've exhausted all the familiar forms? That is to say, what novel design patterns for encoding data will we discover in these new virtual worlds? What new doors can VR open for data exploration?
 
 "New media are new languages, their grammar and syntax yet unknown." McLuhan 1988
 
